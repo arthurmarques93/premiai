@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Convite · PremiAí</title>
-<meta name="description" content="Você foi convidado para um evento no PremiAí. Abra o app ou baixe para participar.">
-<meta property="og:title" content="Convite para o PremiAí">
+<title>Convite · Gala d’Or</title>
+<meta name="description" content="Você foi convidado para um evento na Gala d’Or. Abra o app ou baixe para participar.">
+<meta property="og:title" content="Convite para a Gala d’Or">
 <meta property="og:description" content="Toque para entrar no evento e votar.">
 <meta property="og:image" content="https://arthurmarques93.github.io/premiai/icon.png">
 <meta name="theme-color" content="#090807">
@@ -114,7 +114,7 @@
   <section id="generic" hidden>
     <div style="display:flex;flex-direction:column;gap:10px;align-items:center">
       <span class="eyebrow" data-i18n="welcome">Bem-vindo ao</span>
-      <h1>PremiAí</h1>
+      <h1>Gala d’Or</h1>
       <p class="lead" data-i18n="genericLead">Premiações e votações para o seu evento. Peça o código do evento a quem organizou.</p>
     </div>
   </section>
@@ -132,12 +132,12 @@
     <a class="btn outline" aria-disabled="true" data-i18n="iphoneSoon">iPhone · em breve</a>
     <ol class="steps" id="steps">
       <li><span data-i18n-html="step1">Baixe e instale o app. No Android, permita <b>instalar desta fonte</b> quando o celular perguntar.</span></li>
-      <li><span data-i18n-html="step2">Abra o PremiAí e escolha <b>Participar</b>.</span></li>
+      <li><span data-i18n-html="step2">Abra a Gala d’Or e escolha <b>Participar</b>.</span></li>
       <li><span><span data-i18n="step3a">Digite o código</span> <b id="stepCode" data-i18n="step3code">do evento</b> <span data-i18n="step3b">e o seu nome.</span></span></li>
     </ol>
   </div>
 
-  <p class="small" data-i18n="footer">PremiAí · o código também funciona digitado direto no app.</p>
+  <p class="small" data-i18n="footer">Gala d’Or · o código também funciona digitado direto no app.</p>
   <p class="small"><a href="privacidade.html" id="privacyLink" data-i18n="privacy">Política de privacidade</a> · <a href="suporte.html" id="supportLink" data-i18n="support">Suporte</a></p>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -156,9 +156,9 @@
       eventCode: "Event code", openApp: "Open in the app", copyCode: "Copy code", noApp: "Don't have the app yet?",
       android: "Download for Android", iphoneSoon: "iPhone · coming soon",
       step1: "Download and install the app. On Android, allow <b>install from this source</b> when your phone asks.",
-      step2: "Open PremiAí and choose <b>Join</b>.",
+      step2: "Open Gala d’Or and choose <b>Join</b>.",
       step3a: "Enter the code", step3code: "for the event", step3b: "and your name.",
-      footer: "PremiAí · the code also works typed straight into the app.",
+      footer: "Gala d’Or · the code also works typed straight into the app.",
       privacy: "Privacy policy", support: "Support",
       invite: (c) => `Invite ${c}`, notOpened: "Didn't open? Download the app below.", copied: "Code copied",
       codeIs: (c) => `Code: ${c}`, androidOnly: "Download for Android (Android only)",
@@ -196,7 +196,7 @@
     $("code").textContent = code;
     $("stepCode").textContent = code;
     $("openApp").href = `premiai://evento/${code}`;
-    document.title = `${t("invite", `Convite ${code}`, code)} · PremiAí`;
+    document.title = `${t("invite", `Convite ${code}`, code)} · Gala d’Or`;
 
     // Se o app não abrir em ~1,5 s, a pessoa provavelmente não tem o app.
     $("openApp").addEventListener("click", () => {
@@ -224,7 +224,7 @@
         const event = rows[0];
         if (event) {
           $("eventName").textContent = event.name;
-          document.title = `${event.name} · PremiAí`;
+          document.title = `${event.name} · Gala d’Or`;
         } else {
           $("eventName").textContent = t("anEvent", "um evento");
         }
